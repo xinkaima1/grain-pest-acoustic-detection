@@ -1,0 +1,6 @@
+$CONDA_PREFIX/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Scored the same mealworm windows with archived model A
+Scored the same mealworm windows with archived model B
+Scored the same mealworm windows with archived model C
+Scored the same mealworm windows with archived model D

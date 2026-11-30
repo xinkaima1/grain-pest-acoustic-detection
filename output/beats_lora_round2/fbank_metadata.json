@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+  "checkpoint_sha256": "8d1b234032a9ccff353612dc6c20982346dc2968b205b79d97303eb5e77bfb34",
+  "input_hz": 16000,
+  "clip_seconds": 10
+}

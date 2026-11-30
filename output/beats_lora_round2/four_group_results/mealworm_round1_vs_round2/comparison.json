@@ -1,0 +1,325 @@
+{
+  "threshold": 0.5,
+  "results": [
+    {
+      "variant": "A",
+      "split": "validation",
+      "scope": "white_rice_all_stages",
+      "windows": 123,
+      "round1_detected": 113,
+      "round2_detected": 120,
+      "round1_mean_score": 0.9289698469929579,
+      "round2_mean_score": 0.9583348719085135
+    },
+    {
+      "variant": "A",
+      "split": "validation",
+      "scope": "white_rice_adult",
+      "windows": 30,
+      "round1_detected": 23,
+      "round2_detected": 28,
+      "round1_mean_score": 0.8042729924122493,
+      "round2_mean_score": 0.890648157397906
+    },
+    {
+      "variant": "A",
+      "split": "validation",
+      "scope": "white_rice_larvae",
+      "windows": 93,
+      "round1_detected": 90,
+      "round2_detected": 92,
+      "round1_mean_score": 0.9691946387931865,
+      "round2_mean_score": 0.9801692959441933
+    },
+    {
+      "variant": "A",
+      "split": "validation",
+      "scope": "other_grain_all_stages",
+      "windows": 0,
+      "round1_detected": 0,
+      "round2_detected": 0,
+      "round1_mean_score": null,
+      "round2_mean_score": null
+    },
+    {
+      "variant": "A",
+      "split": "test",
+      "scope": "white_rice_all_stages",
+      "windows": 848,
+      "round1_detected": 848,
+      "round2_detected": 848,
+      "round1_mean_score": 0.9998733702836171,
+      "round2_mean_score": 0.9998475763735906
+    },
+    {
+      "variant": "A",
+      "split": "test",
+      "scope": "white_rice_adult",
+      "windows": 58,
+      "round1_detected": 58,
+      "round2_detected": 58,
+      "round1_mean_score": 0.9999412842865648,
+      "round2_mean_score": 0.9999188297781451
+    },
+    {
+      "variant": "A",
+      "split": "test",
+      "scope": "white_rice_larvae",
+      "windows": 790,
+      "round1_detected": 790,
+      "round2_detected": 790,
+      "round1_mean_score": 0.9998683841922615,
+      "round2_mean_score": 0.9998423451109778
+    },
+    {
+      "variant": "A",
+      "split": "test",
+      "scope": "other_grain_all_stages",
+      "windows": 43,
+      "round1_detected": 41,
+      "round2_detected": 42,
+      "round1_mean_score": 0.968768298625946,
+      "round2_mean_score": 0.974706002446108
+    },
+    {
+      "variant": "B",
+      "split": "validation",
+      "scope": "white_rice_all_stages",
+      "windows": 123,
+      "round1_detected": 116,
+      "round2_detected": 122,
+      "round1_mean_score": 0.9272412115904859,
+      "round2_mean_score": 0.96701496391277
+    },
+    {
+      "variant": "B",
+      "split": "validation",
+      "scope": "white_rice_adult",
+      "windows": 30,
+      "round1_detected": 29,
+      "round2_detected": 29,
+      "round1_mean_score": 0.9466844181219737,
+      "round2_mean_score": 0.9272364829977353
+    },
+    {
+      "variant": "B",
+      "split": "validation",
+      "scope": "white_rice_larvae",
+      "windows": 93,
+      "round1_detected": 87,
+      "round2_detected": 93,
+      "round1_mean_score": 0.9209692094835543,
+      "round2_mean_score": 0.979846731949878
+    },
+    {
+      "variant": "B",
+      "split": "validation",
+      "scope": "other_grain_all_stages",
+      "windows": 0,
+      "round1_detected": 0,
+      "round2_detected": 0,
+      "round1_mean_score": null,
+      "round2_mean_score": null
+    },
+    {
+      "variant": "B",
+      "split": "test",
+      "scope": "white_rice_all_stages",
+      "windows": 848,
+      "round1_detected": 848,
+      "round2_detected": 848,
+      "round1_mean_score": 0.9999209282533178,
+      "round2_mean_score": 0.9999569246088559
+    },
+    {
+      "variant": "B",
+      "split": "test",
+      "scope": "white_rice_adult",
+      "windows": 58,
+      "round1_detected": 58,
+      "round2_detected": 58,
+      "round1_mean_score": 0.9999167487539095,
+      "round2_mean_score": 0.9999618458336798
+    },
+    {
+      "variant": "B",
+      "split": "test",
+      "scope": "white_rice_larvae",
+      "windows": 790,
+      "round1_detected": 790,
+      "round2_detected": 790,
+      "round1_mean_score": 0.9999212351026414,
+      "round2_mean_score": 0.9999565633037423
+    },
+    {
+      "variant": "B",
+      "split": "test",
+      "scope": "other_grain_all_stages",
+      "windows": 43,
+      "round1_detected": 41,
+      "round2_detected": 43,
+      "round1_mean_score": 0.9532926155384197,
+      "round2_mean_score": 0.9877461486084517
+    },
+    {
+      "variant": "C",
+      "split": "validation",
+      "scope": "white_rice_all_stages",
+      "windows": 123,
+      "round1_detected": 123,
+      "round2_detected": 123,
+      "round1_mean_score": 0.9813258425007022,
+      "round2_mean_score": 0.9884694238019184
+    },
+    {
+      "variant": "C",
+      "split": "validation",
+      "scope": "white_rice_adult",
+      "windows": 30,
+      "round1_detected": 30,
+      "round2_detected": 30,
+      "round1_mean_score": 0.9662295639514923,
+      "round2_mean_score": 0.9945300797621409
+    },
+    {
+      "variant": "C",
+      "split": "validation",
+      "scope": "white_rice_larvae",
+      "windows": 93,
+      "round1_detected": 93,
+      "round2_detected": 93,
+      "round1_mean_score": 0.9861956097746408,
+      "round2_mean_score": 0.9865143734921691
+    },
+    {
+      "variant": "C",
+      "split": "validation",
+      "scope": "other_grain_all_stages",
+      "windows": 0,
+      "round1_detected": 0,
+      "round2_detected": 0,
+      "round1_mean_score": null,
+      "round2_mean_score": null
+    },
+    {
+      "variant": "C",
+      "split": "test",
+      "scope": "white_rice_all_stages",
+      "windows": 848,
+      "round1_detected": 848,
+      "round2_detected": 848,
+      "round1_mean_score": 0.9999459918658689,
+      "round2_mean_score": 0.9999671643072704
+    },
+    {
+      "variant": "C",
+      "split": "test",
+      "scope": "white_rice_adult",
+      "windows": 58,
+      "round1_detected": 58,
+      "round2_detected": 58,
+      "round1_mean_score": 0.9999487852228099,
+      "round2_mean_score": 0.9999702470055942
+    },
+    {
+      "variant": "C",
+      "split": "test",
+      "scope": "white_rice_larvae",
+      "windows": 790,
+      "round1_detected": 790,
+      "round2_detected": 790,
+      "round1_mean_score": 0.9999457867839668,
+      "round2_mean_score": 0.9999669379825833
+    },
+    {
+      "variant": "C",
+      "split": "test",
+      "scope": "other_grain_all_stages",
+      "windows": 43,
+      "round1_detected": 43,
+      "round2_detected": 43,
+      "round1_mean_score": 0.9987546108489813,
+      "round2_mean_score": 0.9996486153713492
+    },
+    {
+      "variant": "D",
+      "split": "validation",
+      "scope": "white_rice_all_stages",
+      "windows": 123,
+      "round1_detected": 120,
+      "round2_detected": 123,
+      "round1_mean_score": 0.9529117494821548,
+      "round2_mean_score": 0.984402805809083
+    },
+    {
+      "variant": "D",
+      "split": "validation",
+      "scope": "white_rice_adult",
+      "windows": 30,
+      "round1_detected": 27,
+      "round2_detected": 30,
+      "round1_mean_score": 0.9042219713330268,
+      "round2_mean_score": 0.9830850462118784
+    },
+    {
+      "variant": "D",
+      "split": "validation",
+      "scope": "white_rice_larvae",
+      "windows": 93,
+      "round1_detected": 93,
+      "round2_detected": 93,
+      "round1_mean_score": 0.9686181295302606,
+      "round2_mean_score": 0.9848278895501168
+    },
+    {
+      "variant": "D",
+      "split": "validation",
+      "scope": "other_grain_all_stages",
+      "windows": 0,
+      "round1_detected": 0,
+      "round2_detected": 0,
+      "round1_mean_score": null,
+      "round2_mean_score": null
+    },
+    {
+      "variant": "D",
+      "split": "test",
+      "scope": "white_rice_all_stages",
+      "windows": 848,
+      "round1_detected": 848,
+      "round2_detected": 848,
+      "round1_mean_score": 0.9997555535497531,
+      "round2_mean_score": 0.9996518354230332
+    },
+    {
+      "variant": "D",
+      "split": "test",
+      "scope": "white_rice_adult",
+      "windows": 58,
+      "round1_detected": 58,
+      "round2_detected": 58,
+      "round1_mean_score": 0.9999153449617583,
+      "round2_mean_score": 0.9999084667912845
+    },
+    {
+      "variant": "D",
+      "split": "test",
+      "scope": "white_rice_larvae",
+      "windows": 790,
+      "round1_detected": 790,
+      "round2_detected": 790,
+      "round1_mean_score": 0.9997438220283653,
+      "round2_mean_score": 0.9996329941327059
+    },
+    {
+      "variant": "D",
+      "split": "test",
+      "scope": "other_grain_all_stages",
+      "windows": 43,
+      "round1_detected": 43,
+      "round2_detected": 43,
+      "round1_mean_score": 0.9835000259931698,
+      "round2_mean_score": 0.997260311315226
+    }
+  ]
+}

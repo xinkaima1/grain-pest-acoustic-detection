@@ -1,0 +1,84 @@
+$CONDA_PREFIX/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+BEATs fbank 24/7140
+BEATs fbank 504/7140
+BEATs fbank 984/7140
+BEATs fbank 1464/7140
+BEATs fbank 1944/7140
+BEATs fbank 2424/7140
+BEATs fbank 2904/7140
+BEATs fbank 3384/7140
+BEATs fbank 3864/7140
+BEATs fbank 4344/7140
+BEATs fbank 4824/7140
+BEATs fbank 5304/7140
+BEATs fbank 5784/7140
+BEATs fbank 6264/7140
+BEATs fbank 6744/7140
+BEATs fbank 7140/7140
+A: step 1/1120 loss=0.6692 unique=8
+A: step 80/1120 loss=0.0121 unique=555
+A: step 160/1120 loss=0.0017 unique=875
+A: step 240/1120 loss=0.0017 unique=1195
+A: step 320/1120 loss=0.0007 unique=1515
+A: step 400/1120 loss=0.0008 unique=1835
+A: step 480/1120 loss=0.0033 unique=2155
+A: step 560/1120 loss=0.0001 unique=2475
+A: step 640/1120 loss=0.0011 unique=2795
+A: step 720/1120 loss=0.0001 unique=2909
+A: step 800/1120 loss=0.0001 unique=2909
+A: step 880/1120 loss=0.0001 unique=2909
+A: step 960/1120 loss=0.0000 unique=2909
+A: step 1040/1120 loss=0.0000 unique=2909
+A: step 1120/1120 loss=0.0000 unique=2909
+A saved in 149.67 s
+$CONDA_PREFIX/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+B: step 1/1120 loss=0.6768 unique=8
+B: step 80/1120 loss=0.0590 unique=635
+B: step 160/1120 loss=0.0083 unique=957
+B: step 240/1120 loss=0.0034 unique=1277
+B: step 320/1120 loss=0.0096 unique=1597
+B: step 400/1120 loss=0.0001 unique=1917
+B: step 480/1120 loss=0.0014 unique=2237
+B: step 560/1120 loss=0.0001 unique=2557
+B: step 640/1120 loss=0.0002 unique=2877
+B: step 720/1120 loss=0.0001 unique=2991
+B: step 800/1120 loss=0.0002 unique=2991
+B: step 880/1120 loss=0.0000 unique=2991
+B: step 960/1120 loss=0.0000 unique=2991
+B: step 1040/1120 loss=0.0000 unique=2991
+B: step 1120/1120 loss=0.0052 unique=2991
+B saved in 117.77 s
+C: step 1/1120 loss=0.6917 unique=8
+C: step 80/1120 loss=0.0246 unique=555
+C: step 160/1120 loss=0.0298 unique=875
+C: step 240/1120 loss=0.0087 unique=1195
+C: step 320/1120 loss=0.1135 unique=1515
+C: step 400/1120 loss=0.1014 unique=1835
+C: step 480/1120 loss=0.0298 unique=2155
+C: step 560/1120 loss=0.0606 unique=2475
+C: step 640/1120 loss=0.0004 unique=2795
+C: step 720/1120 loss=0.0123 unique=3115
+C: step 800/1120 loss=0.0009 unique=3435
+C: step 880/1120 loss=0.0470 unique=3755
+C: step 960/1120 loss=0.0002 unique=4075
+C: step 1040/1120 loss=0.0002 unique=4348
+C: step 1120/1120 loss=0.0001 unique=4508
+C saved in 127.66 s
+D: step 1/1120 loss=0.6992 unique=8
+D: step 80/1120 loss=0.2526 unique=635
+D: step 160/1120 loss=0.2434 unique=957
+D: step 240/1120 loss=0.0300 unique=1277
+D: step 320/1120 loss=0.0850 unique=1597
+D: step 400/1120 loss=0.0395 unique=1917
+D: step 480/1120 loss=0.5378 unique=2237
+D: step 560/1120 loss=0.0774 unique=2557
+D: step 640/1120 loss=0.0235 unique=2877
+D: step 720/1120 loss=0.0056 unique=3197
+D: step 800/1120 loss=0.1854 unique=3517
+D: step 880/1120 loss=0.2914 unique=3837
+D: step 960/1120 loss=0.0030 unique=4157
+D: step 1040/1120 loss=0.0008 unique=4430
+D: step 1120/1120 loss=0.0171 unique=4590
+D saved in 116.1 s

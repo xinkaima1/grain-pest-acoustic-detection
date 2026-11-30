@@ -1,0 +1,125 @@
+{
+  "configuration_sha256": "c2544e4e982644ebf769e5b324c6da8fdaf265f0f782ae9a180387bd3d5b5fa1",
+  "variants": {
+    "A": {
+      "adapter_sha256": "f55104cc75ba3db232a0a7f5e3a2247a3b2eefb459aed18647c9ac236704f3f5",
+      "test_rice_by_day": {
+        "2023-06-28": {
+          "positive": 228,
+          "negative": 0,
+          "tp": 228,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.999807561175865,
+          "auc": null
+        },
+        "2023-10-06": {
+          "positive": 1560,
+          "negative": 0,
+          "tp": 1560,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9998886868357658,
+          "auc": null
+        }
+      },
+      "test_rice_mean_recall_across_days": 1.0
+    },
+    "B": {
+      "adapter_sha256": "ae22a8d22e7c4c0b57535c8a158ee998621a9aa0110e77a3219d5c43ba45b702",
+      "test_rice_by_day": {
+        "2023-06-28": {
+          "positive": 228,
+          "negative": 0,
+          "tp": 228,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9996344465435597,
+          "auc": null
+        },
+        "2023-10-06": {
+          "positive": 1560,
+          "negative": 0,
+          "tp": 1560,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9996918668349584,
+          "auc": null
+        }
+      },
+      "test_rice_mean_recall_across_days": 1.0
+    },
+    "C": {
+      "adapter_sha256": "bc1f09e511a15765971825bad91cdb07f235c4474e9acb9c7f7a8cd220e383c5",
+      "test_rice_by_day": {
+        "2023-06-28": {
+          "positive": 228,
+          "negative": 0,
+          "tp": 228,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9998402260897452,
+          "auc": null
+        },
+        "2023-10-06": {
+          "positive": 1560,
+          "negative": 0,
+          "tp": 1560,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9999709914127985,
+          "auc": null
+        }
+      },
+      "test_rice_mean_recall_across_days": 1.0
+    },
+    "D": {
+      "adapter_sha256": "116d388345af7c32967a3d2f4881bb8286007a4d761dce42dfb0e4d3f232a399",
+      "test_rice_by_day": {
+        "2023-06-28": {
+          "positive": 228,
+          "negative": 0,
+          "tp": 228,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "recall": 1.0,
+          "false_positive_rate": null,
+          "score_mean": 0.9984225468677387,
+          "auc": null
+        },
+        "2023-10-06": {
+          "positive": 1560,
+          "negative": 0,
+          "tp": 1559,
+          "fp": 0,
+          "fn": 1,
+          "tn": 0,
+          "recall": 0.9993589743589744,
+          "false_positive_rate": null,
+          "score_mean": 0.9991653244846906,
+          "auc": null
+        }
+      },
+      "test_rice_mean_recall_across_days": 0.9996794871794872
+    }
+  }
+}

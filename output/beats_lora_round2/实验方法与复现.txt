@@ -1,0 +1,21 @@
+第二轮 A-SPID v2 Ch4 四组 LoRA 对照
+
+训练和评价使用白米、小麦粒、燕麦片和玉米片。面粉从训练、验证与测试集剔除。正类增加黄粉虫 Tenebrio molitor，纳入发布日志区分的成虫与幼虫，两种虫态均使用统一活动正类，统计时按虫态报告。沿用杂拟谷盗和四纹豆象成虫的数据口径。正例仍是含虫时段弱标签，负例来自明确的无虫日志。
+
+以第一轮为参照，使用同一套按录音日期封组的切分，保留同样的时钟校正规则排除早期录音。验证日为 2023-05-30 和 2023-06-14。测试日为 2023-05-31、2023-06-28、2023-10-06 和 2023-10-25。白米黄粉虫成虫在公开日志里仅与验证或测试日期对齐。A、B 组从白米幼虫学习黄粉虫，C、D 组还使用训练日的其他粮样成虫。白米测试中的黄粉虫成虫和幼虫分开报告。
+
+四组均从原始 BEATs_iter3 初始化，沿用第一轮的末两层 Q、V、输出投影 LoRA，rank 8、alpha 16、学习率 0.0002、1,120 步、batch 8、随机种子 20261130、0.50 判读阈值。A 为白米正负样本。B 加外粮负样本。C 加外粮正样本。D 同时加外粮正负样本。含外粮组的批配比与第一轮一致。窗口不重叠，10 秒，Ch4 统一重采样至 16 kHz 输入模型。
+
+两轮各自表格包含当轮全部符合条件的窗口。跨轮比较另在四个共同子集上计算，要求原始文件、采样起点、PCM SHA-256、日期与标签都相同。跨轮比较的误报对象为共同的玉米片负例。另将第一轮权重应用到第二轮同一批留出黄粉虫窗口，保存逐段分数和按虫态汇总。第二轮同时改变粮样集合与正类来源，跨轮差异反映两项调整的合并效果。
+
+在工作区根目录下执行数据准备，再使用装好 CUDA 版 PyTorch 和 TorchAudio 的 Python 3.11 环境运行训练。
+
+  python output/beats_lora_round2/prepare.py
+  python output/beats_lora_round2/train.py
+  python output/beats_lora_round2/verify_results.py
+  python output/beats_lora_round2/compare_rounds.py
+  python output/beats_lora_round2/evaluate_previous_on_mealworm.py
+
+若要重复训练，使用 train.py --out 指定另一个输出目录。复现 GitHub 中的实验时，预训练模型来源和 SHA-256 见上一级 beats_lora_smoke/checkpoint_source.json。训练配置、真实样本暴露、逐段预测、参数与汇总指标保存到 four_group_results。
+
+数据集 https://www.kaggle.com/datasets/dkadyrov/stored-product-insect-database-spidb-aspids/versions/2

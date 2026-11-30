@@ -1,0 +1,5 @@
+﻿variant,available_training_clips,unique_seen_training_clips,training_draws,validation_rice_tp,validation_rice_positive,test_rice_tp,test_rice_positive,test_rice_tribolium_tp,test_rice_tribolium_positive,test_rice_callosobruchus_tp,test_rice_callosobruchus_positive,test_rice_mealworm_tp,test_rice_mealworm_positive,test_rice_mealworm_adult_tp,test_rice_mealworm_adult_positive,test_rice_mealworm_larva_tp,test_rice_mealworm_larva_positive,test_other_grain_fp,test_other_grain_negative,test_other_grain_tp,test_other_grain_positive,test_white_rice_negative
+A,2909,2909,8960,172,192,1788,1788,358,358,582,582,848,848,58,58,790,790,0,59,57,77,0
+B,2991,2991,8960,146,192,1788,1788,358,358,582,582,848,848,58,58,790,790,0,59,57,77,0
+C,4942,4508,8960,192,192,1788,1788,358,358,582,582,848,848,58,58,790,790,59,59,77,77,0
+D,5024,4590,8960,187,192,1787,1788,358,358,581,582,848,848,58,58,790,790,4,59,66,77,0

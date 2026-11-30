@@ -1,0 +1,40 @@
+{
+  "train": {
+    "clips": 5024,
+    "minutes": 837.33,
+    "days": 16,
+    "prefixes": 105,
+    "positive": 4707,
+    "negative": 317,
+    "by_material": {
+      "Corn Flakes": 324,
+      "Oatmeal": 456,
+      "Rice": 2909,
+      "Wheat Groats": 1335
+    }
+  },
+  "validation": {
+    "clips": 192,
+    "minutes": 32.0,
+    "days": 2,
+    "prefixes": 3,
+    "positive": 192,
+    "negative": 0,
+    "by_material": {
+      "Rice": 192
+    }
+  },
+  "test": {
+    "clips": 1924,
+    "minutes": 320.67,
+    "days": 4,
+    "prefixes": 5,
+    "positive": 1865,
+    "negative": 59,
+    "by_material": {
+      "Corn Flakes": 69,
+      "Rice": 1788,
+      "Wheat Groats": 67
+    }
+  }
+}

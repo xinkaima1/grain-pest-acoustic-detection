@@ -1,0 +1,18 @@
+{
+  "A": {
+    "scores_recomputed": 12,
+    "maximum_absolute_score_difference": 0.0
+  },
+  "B": {
+    "scores_recomputed": 12,
+    "maximum_absolute_score_difference": 0.0
+  },
+  "C": {
+    "scores_recomputed": 12,
+    "maximum_absolute_score_difference": 0.0
+  },
+  "D": {
+    "scores_recomputed": 12,
+    "maximum_absolute_score_difference": 0.0
+  }
+}

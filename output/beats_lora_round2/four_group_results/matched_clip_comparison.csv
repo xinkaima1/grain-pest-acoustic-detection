@@ -1,0 +1,17 @@
+﻿variant,split,scope,windows,metric,round1,round2,positive_to_negative,negative_to_positive
+A,validation,white_rice_original_species,69,detected_positives,52,52,1,1
+B,validation,white_rice_original_species,69,detected_positives,19,24,0,5
+C,validation,white_rice_original_species,69,detected_positives,69,69,0,0
+D,validation,white_rice_original_species,69,detected_positives,63,64,1,2
+A,test,white_rice_original_species,940,detected_positives,940,940,0,0
+B,test,white_rice_original_species,940,detected_positives,939,940,0,1
+C,test,white_rice_original_species,940,detected_positives,940,940,0,0
+D,test,white_rice_original_species,940,detected_positives,940,939,1,0
+A,test,wheat_positive,34,detected_positives,16,15,1,0
+B,test,wheat_positive,34,detected_positives,9,14,0,5
+C,test,wheat_positive,34,detected_positives,34,34,0,0
+D,test,wheat_positive,34,detected_positives,20,23,0,3
+A,test,corn_flakes_negative,59,false_alarms,0,0,0,0
+B,test,corn_flakes_negative,59,false_alarms,0,0,0,0
+C,test,corn_flakes_negative,59,false_alarms,59,59,0,0
+D,test,corn_flakes_negative,59,false_alarms,3,4,1,2
