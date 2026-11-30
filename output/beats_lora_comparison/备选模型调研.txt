@@ -1,0 +1,45 @@
+白米储粮害虫活动检测模型调研
+2026-11-30
+
+本项目的输入是 A-SPID v2 内部空气麦 Ch4。源 WAV 为 24 kHz 单声道，BEATs 输入为 16 kHz、10 秒。输出为活动声二分类分数。模型比较应沿用相同的录音日划分、可核实的标签和评估口径。公开论文没有提供与本次白米 Ch4 划分可直接比较的排名。
+
+优先对照
+
+1. NatureBEATs，约 90M。NatureLM-audio 的 BEATs 编码器经过生物声学任务训练。可单独提取编码器，沿用二分类头，作为最直接的权重对照。公开基准覆盖多类动物声音，储粮甲虫在粮堆内的活动声仍需检验。
+   项目文档 https://projects.earthspecies.org/naturelm-audio/latest/index.html
+   对照研究 https://www.sciencedirect.com/science/article/pii/S1574954126001718
+   编码器提取 https://github.com/DBD-research-group/BioFoundation#-supported-models
+
+2. ATST-Frame，论文模型约 86M。AudioSet 自监督预训练，输出约 40 ms 一帧的时序表征。适合检验短促虫声是否受益于更细的时间分辨率。论文另有小数据下仅微调末层的实验，接入需要适配时序池化与分类头。
+   论文 https://arxiv.org/html/2306.04186
+   官方代码 https://github.com/Audio-WestlakeU/ATST-SED
+
+3. EfficientAT mn10_as，约 4.88M。AudioSet 预训练的 MobileNetV3，可沿用 PyTorch。适合作轻量对照，在相同验证样本上测召回、误报、显存和延时。主线使用既定 BEATs，EfficientAT 可用冻结特征或微调末层。
+   官方代码 https://github.com/fschmid56/EfficientAT
+
+4. Perch 2.0，约 12M 是编码器参数量。作者训练数据含约 6.3 万条昆虫录音，适合少样本冻结嵌入。模型原生输入为 32 kHz、5 秒，接入当前实验要处理两个子窗的分数聚合。公开基准对储粮甲虫和近场粮堆活动声的覆盖尚未核实。
+   论文 https://arxiv.org/html/2508.04665v1
+
+5. ATSLI-Net，约 4.43K。面向储粮害虫活动声和 MCU。论文报告 ASPID 上 74.37% 准确率，公开权重和与本项目相同的 Ch4 通道、任务定义、分组尚未核实。可作为端侧 TinyML 对照的候选。
+   论文 https://doi.org/10.1016/j.jspr.2026.103282
+
+优先级较低
+
+Whisper、wav2vec 2.0、WavLM。预训练目标主要围绕语音，虫子运动产生的细小摩擦或短脉冲与语音内容目标差距较大。作为通用录音编码器使用时仍需同任务实测。
+   Whisper 模型卡 https://github.com/openai/whisper/blob/main/model-card.md
+   wav2vec 2.0 https://arxiv.org/abs/2006.11477
+   WavLM https://arxiv.org/abs/2110.13900
+
+Qwen2-Audio-7B 与完整 NatureLM-audio。大规模生成解码器提高本地显存和延时开销。7B 权重按 BF16 估算约 14 GB，尚未计入运行时，当前 GPU 为 12 GB 级。用于固定二分类时，生成文本还需解析并另行定义可比较的分数。
+   Qwen2-Audio 模型卡 https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct
+   NatureLM-audio https://projects.earthspecies.org/naturelm-audio/latest/index.html
+
+InsectSet459 上训练的 InsectEffNet 或 PaSST 检查点。训练虫声以直翅目和蝉科的鸣叫为主，与粮堆内储粮甲虫的运动声机制不同。通用 AudioSet 版 PaSST 仍可作一般音频对照。
+   数据集论文 https://doi.org/10.1038/s41597-026-07123-4
+
+AST、AudioMAE。两者都有通用音频表征基础，规模与 BEATs 相近。在缺少相同白米测试证据时，优先测试具有生物声学预训练、帧级分辨率或轻量化优势的候选。
+   AST https://github.com/YuanGongND/ast
+   AudioMAE https://github.com/facebookresearch/AudioMAE
+
+当前 BEATs 的 10 秒音频生成 496 个时频 patch token，线性头前取全局平均。若同一天里有虫的片段只有几个瞬时脉冲，可以先保留 BEATs，沿频率轴合并 patch 后在时间轴做 top-k 或注意力池化。与原有平均池化对照时，两组使用同一划分和阈值口径。
+   原始 BEATs 论文 https://openreview.net/pdf?id=Fj0PRtd4e6

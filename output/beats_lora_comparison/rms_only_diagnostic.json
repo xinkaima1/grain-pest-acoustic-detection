@@ -1,0 +1,59 @@
+{
+  "label_rule": "A white-rice train only; maximize in-sample balanced accuracy; compare broadband RMS only",
+  "positive_if_rms_dbfs": "<= -53.6653",
+  "train_balanced_accuracy": 0.9347725323641116,
+  "train": {
+    "white_rice": {
+      "positive": 2084,
+      "negative": 235,
+      "tp": 1821,
+      "fp": 1,
+      "recall": 0.8738003838771593,
+      "fpr": 0.00425531914893617
+    },
+    "other_grains": {
+      "positive": 1829,
+      "negative": 141,
+      "tp": 1163,
+      "fp": 31,
+      "recall": 0.6358665937670859,
+      "fpr": 0.2198581560283688
+    }
+  },
+  "validation": {
+    "white_rice": {
+      "positive": 69,
+      "negative": 0,
+      "tp": 10,
+      "fp": 0,
+      "recall": 0.14492753623188406,
+      "fpr": null
+    },
+    "other_grains": {
+      "positive": 63,
+      "negative": 0,
+      "tp": 0,
+      "fp": 0,
+      "recall": 0.0,
+      "fpr": null
+    }
+  },
+  "test": {
+    "white_rice": {
+      "positive": 940,
+      "negative": 0,
+      "tp": 781,
+      "fp": 0,
+      "recall": 0.8308510638297872,
+      "fpr": null
+    },
+    "other_grains": {
+      "positive": 34,
+      "negative": 130,
+      "tp": 0,
+      "fp": 0,
+      "recall": 0.0,
+      "fpr": 0.0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+* text=auto
+output/**/manifest.json -text
+output/**/configuration.json -text
+*.pt binary

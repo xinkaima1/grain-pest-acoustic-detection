@@ -1,0 +1,29 @@
+{
+  "seed": 20261130,
+  "steps": 1120,
+  "rank": 8,
+  "alpha": 16,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "last_layers": 2,
+  "batch_size": 8,
+  "learning_rate": 0.0002,
+  "threshold": 0.5,
+  "pooling": "mean across 496 patch tokens",
+  "encoder_mode": "eval; LoRA gradients enabled",
+  "mixed_negative_batch": "3 white rice, 1 other grain",
+  "mixed_positive_batch": "2 white rice, 2 other grain",
+  "sampling": "shuffle per label and rice/other pool; cycle without replacement per pool",
+  "input_hz": 16000,
+  "source_hz": 24000,
+  "clip_seconds": 10,
+  "channel": 4,
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "manifest_sha256": "d0de2912e877b6e672f0c42767211443aee4623c1e94a88390eddc38739092bd",
+  "checkpoint_sha256": "8d1b234032a9ccff353612dc6c20982346dc2968b205b79d97303eb5e77bfb34"
+}

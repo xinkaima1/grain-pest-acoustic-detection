@@ -1,0 +1,482 @@
+[
+  {
+    "split": "test",
+    "day": "2023-05-31",
+    "material": "Wheat Groats",
+    "target": "Callosobruchus maculatus",
+    "clips": 17,
+    "rms_dbfs_p10_p50_p90": [
+      -50.55,
+      -49.24,
+      -47.97
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-05-31",
+    "material": "Wheat Groats",
+    "target": "Tribolium confusum",
+    "clips": 17,
+    "rms_dbfs_p10_p50_p90": [
+      -52.35,
+      -51.56,
+      -35.56
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-06-28",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 52,
+    "rms_dbfs_p10_p50_p90": [
+      -62.64,
+      -61.14,
+      -57.16
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-06-28",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -58.34,
+      -57.23,
+      -42.02
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-10-06",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 530,
+    "rms_dbfs_p10_p50_p90": [
+      -60.23,
+      -56.59,
+      -51.57
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-10-06",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 299,
+    "rms_dbfs_p10_p50_p90": [
+      -60.53,
+      -56.67,
+      -42.55
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-10-25",
+    "material": "Corn Flakes",
+    "target": "No Insects",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -47.55,
+      -46.94,
+      -46.05
+    ]
+  },
+  {
+    "split": "test",
+    "day": "2023-10-25",
+    "material": "Flour",
+    "target": "No Insects",
+    "clips": 71,
+    "rms_dbfs_p10_p50_p90": [
+      -45.88,
+      -45.04,
+      -44.8
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Corn Flakes",
+    "target": "Callosobruchus maculatus",
+    "clips": 51,
+    "rms_dbfs_p10_p50_p90": [
+      -60.13,
+      -58.89,
+      -55.05
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Corn Flakes",
+    "target": "Tribolium confusum",
+    "clips": 44,
+    "rms_dbfs_p10_p50_p90": [
+      -57.47,
+      -54.49,
+      -50.39
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Flour",
+    "target": "Callosobruchus maculatus",
+    "clips": 42,
+    "rms_dbfs_p10_p50_p90": [
+      -58.02,
+      -55.37,
+      -50.21
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 33,
+    "rms_dbfs_p10_p50_p90": [
+      -58.35,
+      -55.53,
+      -45.18
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 75,
+    "rms_dbfs_p10_p50_p90": [
+      -58.0,
+      -55.59,
+      -49.01
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Wheat Groats",
+    "target": "Callosobruchus maculatus",
+    "clips": 54,
+    "rms_dbfs_p10_p50_p90": [
+      -56.16,
+      -53.3,
+      -36.02
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-06-21",
+    "material": "Wheat Groats",
+    "target": "Tribolium confusum",
+    "clips": 118,
+    "rms_dbfs_p10_p50_p90": [
+      -61.24,
+      -59.19,
+      -55.19
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-07-05",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 247,
+    "rms_dbfs_p10_p50_p90": [
+      -57.26,
+      -55.96,
+      -43.92
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-11",
+    "material": "Flour",
+    "target": "Tribolium confusum",
+    "clips": 159,
+    "rms_dbfs_p10_p50_p90": [
+      -60.02,
+      -57.56,
+      -52.15
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-11",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 744,
+    "rms_dbfs_p10_p50_p90": [
+      -61.65,
+      -58.67,
+      -54.23
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-11",
+    "material": "Wheat Groats",
+    "target": "Tribolium confusum",
+    "clips": 531,
+    "rms_dbfs_p10_p50_p90": [
+      -59.64,
+      -57.1,
+      -48.3
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-22",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 88,
+    "rms_dbfs_p10_p50_p90": [
+      -58.49,
+      -55.15,
+      -43.14
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-22",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 224,
+    "rms_dbfs_p10_p50_p90": [
+      -60.72,
+      -57.99,
+      -55.9
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-26",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 520,
+    "rms_dbfs_p10_p50_p90": [
+      -61.58,
+      -59.71,
+      -51.11
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-09-26",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 153,
+    "rms_dbfs_p10_p50_p90": [
+      -62.13,
+      -60.71,
+      -56.58
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-10-23",
+    "material": "Corn Flakes",
+    "target": "No Insects",
+    "clips": 43,
+    "rms_dbfs_p10_p50_p90": [
+      -47.3,
+      -47.07,
+      -46.87
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-10-23",
+    "material": "Rice",
+    "target": "No Insects",
+    "clips": 235,
+    "rms_dbfs_p10_p50_p90": [
+      -53.0,
+      -49.85,
+      -49.1
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-10-24",
+    "material": "Flour",
+    "target": "No Insects",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -48.73,
+      -48.41,
+      -48.1
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-10-24",
+    "material": "Wheat Groats",
+    "target": "Tribolium confusum",
+    "clips": 348,
+    "rms_dbfs_p10_p50_p90": [
+      -53.85,
+      -50.89,
+      -48.68
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2023-11-01",
+    "material": "Wheat Groats",
+    "target": "No Insects",
+    "clips": 16,
+    "rms_dbfs_p10_p50_p90": [
+      -60.31,
+      -55.19,
+      -52.19
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-02-12",
+    "material": "Oatmeal",
+    "target": "No Insects",
+    "clips": 23,
+    "rms_dbfs_p10_p50_p90": [
+      -58.4,
+      -56.61,
+      -50.54
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-02-12",
+    "material": "Oatmeal",
+    "target": "Tribolium confusum",
+    "clips": 53,
+    "rms_dbfs_p10_p50_p90": [
+      -58.56,
+      -57.06,
+      -54.65
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-02-13",
+    "material": "Oatmeal",
+    "target": "Callosobruchus maculatus",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -58.97,
+      -57.62,
+      -55.45
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-03-30",
+    "material": "Oatmeal",
+    "target": "Tribolium confusum",
+    "clips": 105,
+    "rms_dbfs_p10_p50_p90": [
+      -53.42,
+      -51.89,
+      -49.38
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-04-14",
+    "material": "Flour",
+    "target": "Tribolium confusum",
+    "clips": 147,
+    "rms_dbfs_p10_p50_p90": [
+      -56.54,
+      -55.92,
+      -54.94
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-04-14",
+    "material": "Oatmeal",
+    "target": "Tribolium confusum",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -55.57,
+      -54.39,
+      -50.05
+    ]
+  },
+  {
+    "split": "train",
+    "day": "2024-04-14",
+    "material": "Wheat Groats",
+    "target": "Tribolium confusum",
+    "clips": 59,
+    "rms_dbfs_p10_p50_p90": [
+      -54.45,
+      -53.09,
+      -50.51
+    ]
+  },
+  {
+    "split": "validation",
+    "day": "2023-05-30",
+    "material": "Flour",
+    "target": "Callosobruchus maculatus",
+    "clips": 53,
+    "rms_dbfs_p10_p50_p90": [
+      -49.37,
+      -47.95,
+      -44.19
+    ]
+  },
+  {
+    "split": "validation",
+    "day": "2023-05-30",
+    "material": "Flour",
+    "target": "Tribolium confusum",
+    "clips": 10,
+    "rms_dbfs_p10_p50_p90": [
+      -51.94,
+      -48.58,
+      -45.84
+    ]
+  },
+  {
+    "split": "validation",
+    "day": "2023-05-30",
+    "material": "Rice",
+    "target": "Callosobruchus maculatus",
+    "clips": 23,
+    "rms_dbfs_p10_p50_p90": [
+      -51.89,
+      -50.76,
+      -45.88
+    ]
+  },
+  {
+    "split": "validation",
+    "day": "2023-05-30",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 23,
+    "rms_dbfs_p10_p50_p90": [
+      -51.85,
+      -50.32,
+      -44.53
+    ]
+  },
+  {
+    "split": "validation",
+    "day": "2023-06-14",
+    "material": "Rice",
+    "target": "Tribolium confusum",
+    "clips": 23,
+    "rms_dbfs_p10_p50_p90": [
+      -54.75,
+      -52.99,
+      -48.89
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "precision": "BF16 autocast with FP32 parameter storage",
+  "input_hz": 16000,
+  "clip_seconds": 10,
+  "batch_size": 4,
+  "steps": 3,
+  "rank": 8,
+  "alpha": 16,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "encoder_last_layers": 2,
+  "python": "3.11.18",
+  "trainable_parameters": 75266,
+  "frozen_parameters": 90311792,
+  "updated_parameter_tensors": 14,
+  "torch_peak_allocated_mib": 807.75,
+  "torch_peak_reserved_mib": 962.0,
+  "adapter_file": "batch4.pt",
+  "provenance": "ASPID v2 white rice, Ch4, source log weak labels; smoke train only",
+  "step_records": [
+    {
+      "step": 1,
+      "loss": 0.68017578125,
+      "tokens": 496,
+      "seconds": 0.41033081700000196,
+      "files": [
+        "clips/clip_00.wav",
+        "clips/clip_02.wav",
+        "clips/clip_01.wav",
+        "clips/clip_03.wav"
+      ]
+    },
+    {
+      "step": 2,
+      "loss": 0.6962890625,
+      "tokens": 496,
+      "seconds": 0.05427599900001212,
+      "files": [
+        "clips/clip_00.wav",
+        "clips/clip_04.wav",
+        "clips/clip_01.wav",
+        "clips/clip_05.wav"
+      ]
+    },
+    {
+      "step": 3,
+      "loss": 0.66796875,
+      "tokens": 496,
+      "seconds": 0.0524866149999923,
+      "files": [
+        "clips/clip_00.wav",
+        "clips/clip_02.wav",
+        "clips/clip_01.wav",
+        "clips/clip_03.wav"
+      ]
+    }
+  ],
+  "smi_baseline_used_mib": 2654,
+  "smi_baseline_free_mib": 9342,
+  "smi_peak_used_mib": 3867,
+  "smi_min_free_mib": 8129,
+  "smi_samples": 47
+}

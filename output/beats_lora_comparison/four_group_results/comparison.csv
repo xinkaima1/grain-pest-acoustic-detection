@@ -1,0 +1,5 @@
+﻿variant,available_training_clips,unique_seen_training_clips,training_draws,validation_rice_tp,validation_rice_positive,test_rice_tp,test_rice_positive,test_rice_tribolium_tp,test_rice_tribolium_positive,test_rice_callosobruchus_tp,test_rice_callosobruchus_positive,test_other_grain_fp,test_other_grain_negative,test_other_grain_tp,test_other_grain_positive,test_white_rice_negative
+A,2319,2319,8960,52,69,940,940,358,358,582,582,0,130,16,34,0
+B,2460,2460,8960,19,69,939,940,358,358,581,582,0,130,9,34,0
+C,4148,4148,8960,69,69,940,940,358,358,582,582,59,130,34,34,0
+D,4289,4289,8960,63,69,940,940,358,358,582,582,3,130,20,34,0

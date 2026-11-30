@@ -1,0 +1,22 @@
+{
+  "A": {
+    "weights_reloaded": true,
+    "scores_recomputed": 24,
+    "maximum_absolute_score_difference": 0
+  },
+  "B": {
+    "weights_reloaded": true,
+    "scores_recomputed": 24,
+    "maximum_absolute_score_difference": 0
+  },
+  "C": {
+    "weights_reloaded": true,
+    "scores_recomputed": 24,
+    "maximum_absolute_score_difference": 0
+  },
+  "D": {
+    "weights_reloaded": true,
+    "scores_recomputed": 24,
+    "maximum_absolute_score_difference": 0
+  }
+}

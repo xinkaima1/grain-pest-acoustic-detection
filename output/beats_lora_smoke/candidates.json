@@ -1,0 +1,98 @@
+[
+  {
+    "target": "No Insects",
+    "label": 0,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_10_23_03_03_19.900_t00100",
+    "source_path": "aspids/aspids/2023/10/23/2023_10_23_03_03_19.900_t00100/2023_10_23_03_03_19.900_t00100_Ch4_00001.wav",
+    "timestamp": "2023-10-23T03:04:03",
+    "frames_offset": 1034400,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV confirmed No Insects",
+    "label_interval": [
+      "2023-10-23 03:04:00",
+      "2023-10-23 03:14:00"
+    ]
+  },
+  {
+    "target": "No Insects",
+    "label": 0,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_10_23_12_50_06.428_t00100",
+    "source_path": "aspids/aspids/2023/10/23/2023_10_23_12_50_06.428_t00100/2023_10_23_12_50_06.428_t00100_Ch4_00001.wav",
+    "timestamp": "2023-10-23T12:50:07.428000",
+    "frames_offset": 24000,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV confirmed No Insects",
+    "label_interval": [
+      "2023-10-23 12:50:00",
+      "2023-10-23 13:20:00"
+    ]
+  },
+  {
+    "target": "Tribolium confusum",
+    "label": 1,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_06_21_17_00_29.404_t00100",
+    "source_path": "aspids/aspids/2023/06/21/2023_06_21_17_00_29.404_t00100/2023_06_21_17_00_29.404_t00100_Ch4_00001.wav",
+    "timestamp": "2023-06-21T17:00:30.404000",
+    "frames_offset": 24000,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV interval; weak insect-presence label",
+    "label_interval": [
+      "2023-06-21 17:00:00",
+      "2023-06-21 17:15:00"
+    ]
+  },
+  {
+    "target": "Tribolium confusum",
+    "label": 1,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_06_21_17_04_57.186_t00100",
+    "source_path": "aspids/aspids/2023/06/21/2023_06_21_17_04_57.186_t00100/2023_06_21_17_04_57.186_t00100_Ch4_00001.wav",
+    "timestamp": "2023-06-21T17:04:58.186000",
+    "frames_offset": 24000,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV interval; weak insect-presence label",
+    "label_interval": [
+      "2023-06-21 17:00:00",
+      "2023-06-21 17:15:00"
+    ]
+  },
+  {
+    "target": "Callosobruchus maculatus",
+    "label": 1,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_06_21_19_32_57.826_t00100",
+    "source_path": "aspids/aspids/2023/06/21/2023_06_21_19_32_57.826_t00100/2023_06_21_19_32_57.826_t00100_Ch4_00001.wav",
+    "timestamp": "2023-06-21T19:36:03",
+    "frames_offset": 4444176,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV interval; weak insect-presence label",
+    "label_interval": [
+      "2023-06-21 19:36:00",
+      "2023-06-21 19:46:00"
+    ]
+  },
+  {
+    "target": "Callosobruchus maculatus",
+    "label": 1,
+    "material": "Rice",
+    "channel": 4,
+    "parent": "2023_06_21_19_37_24.436_t00100",
+    "source_path": "aspids/aspids/2023/06/21/2023_06_21_19_37_24.436_t00100/2023_06_21_19_37_24.436_t00100_Ch4_00001.wav",
+    "timestamp": "2023-06-21T19:37:25.436000",
+    "frames_offset": 24000,
+    "duration_seconds": 10,
+    "label_source": "ASPID CSV interval; weak insect-presence label",
+    "label_interval": [
+      "2023-06-21 19:36:00",
+      "2023-06-21 19:46:00"
+    ]
+  }
+]

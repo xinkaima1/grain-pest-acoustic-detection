@@ -1,0 +1,38 @@
+A-SPID v2 Ch4 白米害虫活动检测 BEATs LoRA 四组对照
+2026-11-30
+
+材料和标签
+
+正类合并杂拟谷盗和四纹豆象成虫。粮样包括白米、小麦粒、面粉、燕麦片、玉米片。负类采用发布日志明确标为 No Insects 的时间段。正类沿用有虫时段的弱标签，10 秒窗口级活动尚待逐段复听确认。
+
+保留日志标为 Silence 的完整 10 秒非重叠窗口，去除重叠的环境干扰标注、其他标签冲突、模糊的区间边缘和重复 PCM。按原始文件名归并同一录音的 Ch4 分块，日志时间与源 WAV 字节偏移写入清单。完整发布文件索引为 12,855 项，本次实验只保留入组片段所需的 Ch4 PCM 区间。
+
+先按录音日封组，再切出完整窗口。验证日为 2023-05-30 和 2023-06-14。测试日为 2023-05-31、2023-06-28、2023-10-06 和 2023-10-25。白米测试阳性来自其中的 2023-06-28、2023-10-06。已知白米无虫的 2023-10-23 全用于训练。其他粮样测试负例来自 2023-10-25 的面粉、玉米片。验证集用于观察阳性响应。
+
+模型和比较条件
+
+A 使用白米正、负样本。B 在 A 基础上加入其他粮样负样本。C 在 A 基础上加入其他粮样正样本。D 同时加入其他粮样正、负样本。两种成虫在四组里都使用相同的二分类正标签，虫种信息保留在清单和结果中。
+
+四组从同一 BEATs_iter3 自监督权重重新开始。源 PCM 为 24 kHz、24 bit 单声道，输入重采样至 16 kHz，BEATs 输出 496 个 patch token 后做全局均值。最后两层 Q、V 及输出投影的 LoRA 用 rank 8、alpha 16，另训练二分类线性头。基座参数全部冻结，关闭基座 dropout，使用 BF16 自动混合精度，参数以 FP32 保存。
+
+每组 1,120 个 AdamW 更新步，学习率 0.0002，随机种子 20261130。每步取 4 个正样本和 4 个负样本。混合正类每步取白米与其他粮样各 2 个。混合负类每步取白米 3 个、其他粮样 1 个。每个池每轮打乱后无放回取样，耗尽后重新打乱。逐步实际使用的片段编号及类别覆盖均保存。分数阈值预设为 0.50，未用测试集择阈值。模型用同一个测试集比较。
+
+复现命令
+
+在工作区根目录的 PowerShell 中运行，利用已保存的 file_listing_v2.json 和缓存的音频区间。首次重建需要连接 Kaggle 的公开下载服务。
+
+  python output/beats_lora_comparison/prepare.py
+
+在同一个工作区根目录的 WSL Ubuntu 中运行，Python 环境沿用上一轮 BEATs 显存试跑。重新训练可指定不同的 --out 目录。默认步骤与本次一致。
+
+  $CONDA_PREFIX/bin/python output/beats_lora_comparison/train.py --out output/beats_lora_comparison/four_group_results
+
+回到 PowerShell 核对四组样本实际使用、标签配比、切分边界与重新计算的指标，并写出各权重的 SHA-256。
+
+  python output/beats_lora_comparison/verify_results.py
+
+结果目录包含 configuration.json、split_counts.json、comparison.csv、comparison.json、verification.json，以及 A 至 D 四组的 adapter.pt、训练步日志、训练暴露计数、验证和测试逐段分数、详细指标。adapter.pt 搭配同一个原始 BEATs_iter3 权重使用。
+
+数据集 https://www.kaggle.com/datasets/dkadyrov/stored-product-insect-database-spidb-aspids/versions/2
+作者采集方法 https://www.mdpi.com/1424-8220/24/20/6736
+BEATs 源码 https://github.com/microsoft/unilm/tree/master/beats

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.partial
+*.partial.npy
+*.pcm
+*.wav
+*.npy
+BEATs_iter3.pt
+output/**/audio/
+output/**/clips/
+output/**/preflight_check/
