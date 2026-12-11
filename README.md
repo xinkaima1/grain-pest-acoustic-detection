@@ -2,6 +2,8 @@
 
 毕业设计以储粮白米为主要应用场景，通过粮样近场录音判别有无可检测的害虫活动声。训练采用 A-SPID v2 的内部空气麦 Ch4，云端模型使用 BEATs 迭代三预训练权重与 LoRA。虫种和虫态留作实验分析，模型统一输出活动分数。
 
+[学术主页项目介绍](https://xinkaima1.github.io/projects/4_grain_pest_acoustic_detection/)
+
 ## 实验目录
 
 | 轮次 | 内容 | 结果 |
