@@ -1,0 +1,17 @@
+{
+  "input": "output/beats_lora_round2/four_group_results/D/test_predictions.csv",
+  "input_sha256": "9a47a01c8c5978c73c69c45aceaf9f514295f5d81895bdd5ff81f909d135746c",
+  "scope": "Local replay of archived prediction metadata with injected faults and SQLite",
+  "fault_rule": "row index (1-based) modulo 40: 0 drop, 1 checksum corruption, 2 lost ACK",
+  "messages": 1924,
+  "attempts": 2070,
+  "pre_delivery_drops": 48,
+  "checksum_rejections": 49,
+  "lost_acknowledgments": 49,
+  "duplicate_receipts": 49,
+  "restarts": 1,
+  "persisted": 1924,
+  "unique_final_records": 1924,
+  "lost_records": 0,
+  "final_data_equal_to_original": true
+}

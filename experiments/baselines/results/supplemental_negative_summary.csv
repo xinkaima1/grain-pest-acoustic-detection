@@ -1,0 +1,13 @@
+﻿model,cohort,material,windows,recording_dates,parents,false_positives,false_positive_rate
+mfcc_svm,independent_in_scope,Corn Flakes,59,1,1,6,0.1016949152542373
+mfcc_svm,independent_out_of_scope,Flour,71,1,1,17,0.23943661971830985
+mfcc_svm,independent_out_of_scope,Wet Rice,336,1,1,336,1.0
+mfcc_cnn,independent_in_scope,Corn Flakes,59,1,1,0,0.0
+mfcc_cnn,independent_out_of_scope,Flour,71,1,1,2,0.028169014084507043
+mfcc_cnn,independent_out_of_scope,Wet Rice,336,1,1,336,1.0
+beats_linear,independent_in_scope,Corn Flakes,59,1,1,0,0.0
+beats_linear,independent_out_of_scope,Flour,71,1,1,0,0.0
+beats_linear,independent_out_of_scope,Wet Rice,336,1,1,231,0.6875
+beats_lora,independent_in_scope,Corn Flakes,59,1,1,4,0.06779661016949153
+beats_lora,independent_out_of_scope,Flour,71,1,1,0,0.0
+beats_lora,independent_out_of_scope,Wet Rice,336,1,1,253,0.7529761904761905

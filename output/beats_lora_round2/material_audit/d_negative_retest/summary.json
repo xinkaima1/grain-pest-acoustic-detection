@@ -1,0 +1,93 @@
+{
+  "variant": "round2_D",
+  "threshold": 0.5,
+  "summaries": [
+    {
+      "cohort": "independent_in_scope",
+      "material": "Corn Flakes",
+      "windows": 59,
+      "false_positives": 4,
+      "false_positive_rate": 0.06779661016949153,
+      "recording_dates": 1,
+      "recording_prefixes": 1,
+      "minutes": 9.833333333333334,
+      "minimum_score": 0.002082970691844821,
+      "maximum_score": 0.6179162263870239
+    },
+    {
+      "cohort": "independent_out_of_scope",
+      "material": "Flour",
+      "windows": 71,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "recording_dates": 1,
+      "recording_prefixes": 1,
+      "minutes": 11.833333333333334,
+      "minimum_score": 0.00010229985491605476,
+      "maximum_score": 0.0022518474142998457
+    },
+    {
+      "cohort": "independent_out_of_scope",
+      "material": "Wet Rice",
+      "windows": 336,
+      "false_positives": 253,
+      "false_positive_rate": 0.7529761904761905,
+      "recording_dates": 1,
+      "recording_prefixes": 1,
+      "minutes": 56.0,
+      "minimum_score": 0.0018102108733728528,
+      "maximum_score": 0.9998766183853149
+    },
+    {
+      "cohort": "training_seen",
+      "material": "Corn Flakes",
+      "windows": 43,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "recording_dates": 1,
+      "recording_prefixes": 1,
+      "minutes": 7.166666666666667,
+      "minimum_score": 0.00025714197545312345,
+      "maximum_score": 0.020332353189587593
+    },
+    {
+      "cohort": "training_seen",
+      "material": "Oatmeal",
+      "windows": 23,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "recording_dates": 1,
+      "recording_prefixes": 1,
+      "minutes": 3.8333333333333335,
+      "minimum_score": 0.0029349515680223703,
+      "maximum_score": 0.3396085798740387
+    },
+    {
+      "cohort": "training_seen",
+      "material": "Rice",
+      "windows": 235,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "recording_dates": 1,
+      "recording_prefixes": 2,
+      "minutes": 39.166666666666664,
+      "minimum_score": 0.0002531563804950565,
+      "maximum_score": 0.15921740233898163
+    },
+    {
+      "cohort": "training_seen",
+      "material": "Wheat Groats",
+      "windows": 16,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "recording_dates": 1,
+      "recording_prefixes": 2,
+      "minutes": 2.6666666666666665,
+      "minimum_score": 0.002182716503739357,
+      "maximum_score": 0.07978201657533646
+    }
+  ],
+  "archived_held_out_decisions_reproduced": 59,
+  "pcm_hashes_verified": 783,
+  "round2_cached_feature_matches": 376
+}

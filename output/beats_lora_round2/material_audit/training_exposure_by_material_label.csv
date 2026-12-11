@@ -1,0 +1,33 @@
+﻿variant,material,label,unique_windows,training_draws
+A,Rice,0,235,4480
+A,Rice,1,2674,4480
+A,Wheat Groats,0,0,0
+A,Wheat Groats,1,0,0
+A,Oatmeal,0,0,0
+A,Oatmeal,1,0,0
+A,Corn Flakes,0,0,0
+A,Corn Flakes,1,0,0
+B,Rice,0,235,3360
+B,Rice,1,2674,4480
+B,Wheat Groats,0,16,217
+B,Wheat Groats,1,0,0
+B,Oatmeal,0,23,314
+B,Oatmeal,1,0,0
+B,Corn Flakes,0,43,589
+B,Corn Flakes,1,0,0
+C,Rice,0,235,4480
+C,Rice,1,2240,2240
+C,Wheat Groats,0,0,0
+C,Wheat Groats,1,1319,1453
+C,Oatmeal,0,0,0
+C,Oatmeal,1,433,476
+C,Corn Flakes,0,0,0
+C,Corn Flakes,1,281,311
+D,Rice,0,235,3360
+D,Rice,1,2240,2240
+D,Wheat Groats,0,16,217
+D,Wheat Groats,1,1319,1453
+D,Oatmeal,0,23,314
+D,Oatmeal,1,433,476
+D,Corn Flakes,0,43,589
+D,Corn Flakes,1,281,311

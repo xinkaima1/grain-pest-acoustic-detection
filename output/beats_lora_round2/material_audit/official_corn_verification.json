@@ -1,0 +1,43 @@
+{
+  "official_log_sha256": "b99e9fa61b38e53fdd95d8bd860bd4ba00ba0f2f88abbec31f70fcdfccd030cb",
+  "log_byte_match": null,
+  "controls": [
+    {
+      "start": "2023-10-23 21:08:00",
+      "end": "2023-10-23 21:16:00",
+      "target": "No Insects",
+      "material": "Corn Flakes",
+      "description": "",
+      "noise": "Silence"
+    },
+    {
+      "start": "2023-10-25 02:18:00",
+      "end": "2023-10-25 02:28:00",
+      "target": "No Insects",
+      "material": "Corn Flakes",
+      "description": "",
+      "noise": "Silence"
+    }
+  ],
+  "held_out_clip_count": 59,
+  "sampled_pcm_matches": [
+    {
+      "source_path": "aspids/aspids/2023/10/25/2023_10_25_02_17_37.360_t00100/2023_10_25_02_17_37.360_t00100_Ch4_00001.wav",
+      "matched_clip_ids": [
+        "898bb905a09c7f524922",
+        "021ee46aa544d22d402b"
+      ],
+      "source_rate_hz": 24000,
+      "source_bit_depth": 24
+    },
+    {
+      "source_path": "aspids/aspids/2023/10/25/2023_10_25_02_17_37.360_t00100/2023_10_25_02_17_37.360_t00100_Ch4_00002.wav",
+      "matched_clip_ids": [
+        "08d323a59a6a67e6fb85",
+        "895462478ecdfb6d29f5"
+      ],
+      "source_rate_hz": 24000,
+      "source_bit_depth": 24
+    }
+  ]
+}

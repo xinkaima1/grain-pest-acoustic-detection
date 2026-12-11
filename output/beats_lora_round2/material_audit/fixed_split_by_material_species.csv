@@ -1,0 +1,161 @@
+﻿source,variant,phase,material,target,metric,count,windows,rate,recording_days,parents,dates,score_min,score_median,score_max
+round2_original,A,test,Rice,Tribolium confusum,recall,358,358,1.0,2,2,2023-06-28|2023-10-06,0.9709092378616333,0.9999501705169678,0.9999706745147705
+round2_original,A,test,Rice,Callosobruchus maculatus,recall,582,582,1.0,2,2,2023-06-28|2023-10-06,0.9984752535820007,0.9999635219573975,0.9999732971191406
+round2_original,A,test,Rice,Tenebrio molitor,recall,58,58,1.0,1,2,2023-06-28,0.9995694756507874,0.999955952167511,0.9999706745147705
+round2_original,A,test,Rice,Tenebrio molitor larvae,recall,790,790,1.0,2,2,2023-06-28|2023-10-06,0.9896718263626099,0.999931812286377,0.9999706745147705
+round2_original,A,test,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,test,Wheat Groats,Tribolium confusum,recall,13,17,0.7647058823529411,1,1,2023-05-31,0.023153411224484444,0.9591543078422546,0.9999501705169678
+round2_original,A,test,Wheat Groats,Callosobruchus maculatus,recall,2,17,0.11764705882352941,1,1,2023-05-31,7.254361844388768e-05,0.012241275981068611,0.9932025074958801
+round2_original,A,test,Wheat Groats,Tenebrio molitor,recall,11,11,1.0,1,1,2023-05-31,0.729519784450531,0.998245358467102,0.9997262358665466
+round2_original,A,test,Wheat Groats,Tenebrio molitor larvae,recall,21,22,0.9545454545454546,1,1,2023-05-31,0.3413628935813904,0.9992677569389343,0.9998644590377808
+round2_original,A,test,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,test,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,A,test,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,A,test,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,A,test,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,A,test,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,test,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,A,test,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,A,test,Corn Flakes,Tenebrio molitor,recall,10,10,1.0,1,1,2023-05-31,0.9926542043685913,0.998432993888855,0.9992792010307312
+round2_original,A,test,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,A,test,Corn Flakes,No Insects,false_positive_rate,0,59,0.0,1,1,2023-10-25,3.8831109122838825e-05,7.031184213701636e-05,0.00016865275392774493
+round2_original,A,validation,Rice,Tribolium confusum,recall,45,46,0.9782608695652174,2,2,2023-05-30|2023-06-14,0.0017546142917126417,0.9984495341777802,0.9999274015426636
+round2_original,A,validation,Rice,Callosobruchus maculatus,recall,7,23,0.30434782608695654,1,1,2023-05-30,0.00023782205244060606,0.06804042309522629,0.9999151229858398
+round2_original,A,validation,Rice,Tenebrio molitor,recall,28,30,0.9333333333333333,2,2,2023-05-30|2023-06-14,0.2590751051902771,0.9915949702262878,0.9996199607849121
+round2_original,A,validation,Rice,Tenebrio molitor larvae,recall,92,93,0.989247311827957,2,2,2023-05-30|2023-06-14,0.472866028547287,0.9982725381851196,0.9998260140419006
+round2_original,A,validation,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,validation,Wheat Groats,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,A,validation,Wheat Groats,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,A,validation,Wheat Groats,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,A,validation,Wheat Groats,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,A,validation,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,validation,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,A,validation,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,A,validation,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,A,validation,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,A,validation,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,A,validation,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,A,validation,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,A,validation,Corn Flakes,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,A,validation,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,A,validation,Corn Flakes,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,test,Rice,Tribolium confusum,recall,358,358,1.0,2,2,2023-06-28|2023-10-06,0.9252299070358276,0.9999798536300659,0.9999856948852539
+round2_original,B,test,Rice,Callosobruchus maculatus,recall,582,582,1.0,2,2,2023-06-28|2023-10-06,0.6010082960128784,0.9999798536300659,0.9999861717224121
+round2_original,B,test,Rice,Tenebrio molitor,recall,58,58,1.0,1,2,2023-06-28,0.9997695088386536,0.9999772310256958,0.9999852180480957
+round2_original,B,test,Rice,Tenebrio molitor larvae,recall,790,790,1.0,2,2,2023-06-28|2023-10-06,0.9976769089698792,0.9999741315841675,0.9999852180480957
+round2_original,B,test,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,test,Wheat Groats,Tribolium confusum,recall,13,17,0.7647058823529411,1,1,2023-05-31,0.011508150026202202,0.9755768775939941,0.9999678134918213
+round2_original,B,test,Wheat Groats,Callosobruchus maculatus,recall,1,17,0.058823529411764705,1,1,2023-05-31,1.520683872513473e-05,4.400118632474914e-05,0.9871788024902344
+round2_original,B,test,Wheat Groats,Tenebrio molitor,recall,11,11,1.0,1,1,2023-05-31,0.8652240633964539,0.9998089671134949,0.9999097585678101
+round2_original,B,test,Wheat Groats,Tenebrio molitor larvae,recall,22,22,1.0,1,1,2023-05-31,0.70537930727005,0.9999008178710938,0.9999716281890869
+round2_original,B,test,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,test,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,B,test,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,B,test,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,B,test,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,B,test,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,test,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,B,test,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,B,test,Corn Flakes,Tenebrio molitor,recall,10,10,1.0,1,1,2023-05-31,0.9989836812019348,0.9997842013835907,0.9998726844787598
+round2_original,B,test,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,B,test,Corn Flakes,No Insects,false_positive_rate,0,59,0.0,1,1,2023-10-25,1.3846004549122881e-05,1.520683872513473e-05,1.7231572201126255e-05
+round2_original,B,validation,Rice,Tribolium confusum,recall,22,46,0.4782608695652174,2,2,2023-05-30|2023-06-14,0.00010554686741670594,0.41731077432632446,0.997285008430481
+round2_original,B,validation,Rice,Callosobruchus maculatus,recall,2,23,0.08695652173913043,1,1,2023-05-30,2.0785171727766283e-05,0.00017952796770259738,0.9981030225753784
+round2_original,B,validation,Rice,Tenebrio molitor,recall,29,30,0.9666666666666667,2,2,2023-05-30|2023-06-14,0.21535073220729828,0.9987311363220215,0.9998910427093506
+round2_original,B,validation,Rice,Tenebrio molitor larvae,recall,93,93,1.0,2,2,2023-05-30|2023-06-14,0.7138307690620422,0.9988664388656616,0.9999517202377319
+round2_original,B,validation,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,validation,Wheat Groats,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,B,validation,Wheat Groats,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,B,validation,Wheat Groats,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,B,validation,Wheat Groats,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,B,validation,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,validation,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,B,validation,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,B,validation,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,B,validation,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,B,validation,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,B,validation,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,B,validation,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,B,validation,Corn Flakes,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,B,validation,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,B,validation,Corn Flakes,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,test,Rice,Tribolium confusum,recall,358,358,1.0,2,2,2023-06-28|2023-10-06,0.9744347929954529,0.9999772310256958,0.9999804496765137
+round2_original,C,test,Rice,Callosobruchus maculatus,recall,582,582,1.0,2,2,2023-06-28|2023-10-06,0.9999068975448608,0.9999792575836182,0.9999804496765137
+round2_original,C,test,Rice,Tenebrio molitor,recall,58,58,1.0,1,2,2023-06-28,0.999937891960144,0.9999756813049316,0.9999798536300659
+round2_original,C,test,Rice,Tenebrio molitor larvae,recall,790,790,1.0,2,2,2023-06-28|2023-10-06,0.9981030225753784,0.9999749660491943,0.9999804496765137
+round2_original,C,test,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,test,Wheat Groats,Tribolium confusum,recall,17,17,1.0,1,1,2023-05-31,0.9989350438117981,0.9999611377716064,0.9999706745147705
+round2_original,C,test,Wheat Groats,Callosobruchus maculatus,recall,17,17,1.0,1,1,2023-05-31,0.9991958737373352,0.9999531507492065,0.9999724626541138
+round2_original,C,test,Wheat Groats,Tenebrio molitor,recall,11,11,1.0,1,1,2023-05-31,0.9963500499725342,0.9998766183853149,0.9999517202377319
+round2_original,C,test,Wheat Groats,Tenebrio molitor larvae,recall,22,22,1.0,1,1,2023-05-31,0.9935117363929749,0.9999611377716064,0.9999756813049316
+round2_original,C,test,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,test,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,C,test,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,C,test,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,C,test,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,C,test,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,test,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,C,test,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,C,test,Corn Flakes,Tenebrio molitor,recall,10,10,1.0,1,1,2023-05-31,0.9997219443321228,0.9998989701271057,0.9999397993087769
+round2_original,C,test,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,C,test,Corn Flakes,No Insects,false_positive_rate,59,59,1.0,1,1,2023-10-25,0.9964619278907776,0.9998313188552856,0.9999657869338989
+round2_original,C,validation,Rice,Tribolium confusum,recall,46,46,1.0,2,2,2023-05-30|2023-06-14,0.8407825827598572,0.9999768137931824,0.9999798536300659
+round2_original,C,validation,Rice,Callosobruchus maculatus,recall,23,23,1.0,1,1,2023-05-30,0.9979493021965027,0.9999531507492065,0.9999772310256958
+round2_original,C,validation,Rice,Tenebrio molitor,recall,30,30,1.0,2,2,2023-05-30|2023-06-14,0.9458011984825134,0.999880313873291,0.9999667406082153
+round2_original,C,validation,Rice,Tenebrio molitor larvae,recall,93,93,1.0,2,2,2023-05-30|2023-06-14,0.5691343545913696,0.9999274015426636,0.9999778270721436
+round2_original,C,validation,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,validation,Wheat Groats,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,C,validation,Wheat Groats,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,C,validation,Wheat Groats,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,C,validation,Wheat Groats,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,C,validation,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,validation,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,C,validation,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,C,validation,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,C,validation,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,C,validation,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,C,validation,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,C,validation,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,C,validation,Corn Flakes,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,C,validation,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,C,validation,Corn Flakes,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,test,Rice,Tribolium confusum,recall,358,358,1.0,2,2,2023-06-28|2023-10-06,0.7690802216529846,0.999937891960144,0.9999667406082153
+round2_original,D,test,Rice,Callosobruchus maculatus,recall,581,582,0.9982817869415808,2,2,2023-06-28|2023-10-06,0.4951173663139343,0.99991774559021,0.9999635219573975
+round2_original,D,test,Rice,Tenebrio molitor,recall,58,58,1.0,1,2,2023-06-28,0.9996017813682556,0.9999328851699829,0.9999586343765259
+round2_original,D,test,Rice,Tenebrio molitor larvae,recall,790,790,1.0,2,2,2023-06-28|2023-10-06,0.9728307723999023,0.9999125003814697,0.9999635219573975
+round2_original,D,test,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,test,Wheat Groats,Tribolium confusum,recall,17,17,1.0,1,1,2023-05-31,0.9911527037620544,0.9989350438117981,0.9999039173126221
+round2_original,D,test,Wheat Groats,Callosobruchus maculatus,recall,6,17,0.35294117647058826,1,1,2023-05-31,0.012241275981068611,0.3420219123363495,0.9940890073776245
+round2_original,D,test,Wheat Groats,Tenebrio molitor,recall,11,11,1.0,1,1,2023-05-31,0.9828232526779175,0.9986541271209717,0.999841570854187
+round2_original,D,test,Wheat Groats,Tenebrio molitor larvae,recall,22,22,1.0,1,1,2023-05-31,0.9485372304916382,0.9995721578598022,0.9999227523803711
+round2_original,D,test,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,test,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,D,test,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,D,test,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,D,test,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,D,test,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,test,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,D,test,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,D,test,Corn Flakes,Tenebrio molitor,recall,10,10,1.0,1,1,2023-05-31,0.9985895752906799,0.9993821382522583,0.9996646642684937
+round2_original,D,test,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,D,test,Corn Flakes,No Insects,false_positive_rate,4,59,0.06779661016949153,1,1,2023-10-25,0.002082970691844821,0.034100428223609924,0.6179162263870239
+round2_original,D,validation,Rice,Tribolium confusum,recall,45,46,0.9782608695652174,2,2,2023-05-30|2023-06-14,0.42071861028671265,0.9996048808097839,0.999931812286377
+round2_original,D,validation,Rice,Callosobruchus maculatus,recall,19,23,0.8260869565217391,1,1,2023-05-30,0.018404891714453697,0.9709092378616333,0.99991774559021
+round2_original,D,validation,Rice,Tenebrio molitor,recall,30,30,1.0,2,2,2023-05-30|2023-06-14,0.8615382313728333,0.9994469285011292,0.9998148083686829
+round2_original,D,validation,Rice,Tenebrio molitor larvae,recall,93,93,1.0,2,2,2023-05-30|2023-06-14,0.6136996746063232,0.9989836812019348,0.9998977184295654
+round2_original,D,validation,Rice,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,validation,Wheat Groats,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,D,validation,Wheat Groats,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,D,validation,Wheat Groats,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,D,validation,Wheat Groats,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,D,validation,Wheat Groats,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,validation,Oatmeal,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,D,validation,Oatmeal,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,D,validation,Oatmeal,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,D,validation,Oatmeal,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,D,validation,Oatmeal,No Insects,false_positive_rate,0,0,,0,0,,,,
+round2_original,D,validation,Corn Flakes,Tribolium confusum,recall,0,0,,0,0,,,,
+round2_original,D,validation,Corn Flakes,Callosobruchus maculatus,recall,0,0,,0,0,,,,
+round2_original,D,validation,Corn Flakes,Tenebrio molitor,recall,0,0,,0,0,,,,
+round2_original,D,validation,Corn Flakes,Tenebrio molitor larvae,recall,0,0,,0,0,,,,
+round2_original,D,validation,Corn Flakes,No Insects,false_positive_rate,0,0,,0,0,,,,

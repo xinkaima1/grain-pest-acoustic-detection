@@ -1,0 +1,21 @@
+{
+  "tested_windows": 80,
+  "parent_recordings": 5,
+  "clip_selection": "evenly spaced sorted clip IDs within each test material/target/label stratum",
+  "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
+  "target_bits_per_second": 16000,
+  "container": "Ogg",
+  "codec": "libopus CBR, audio application",
+  "pcm_bytes_per_window": 320000,
+  "min_ogg_opus_bytes": 20974,
+  "median_ogg_opus_bytes": 20974.0,
+  "max_ogg_opus_bytes": 20974,
+  "decoded_windows_same_sample_count": 80,
+  "definitive_negative_windows": 8,
+  "median_signal_to_distortion_db": 10.171801538956071,
+  "decision_changes_at_0_5": 4,
+  "median_absolute_score_change": 0.03981694579124451,
+  "max_absolute_score_change": 0.36247992515563965,
+  "detector": "Round 2 D frozen BEATs with primary-seed linear classifier",
+  "scope": "local encode/decode and inference, excluding microphones, probe, wireless, and battery"
+}

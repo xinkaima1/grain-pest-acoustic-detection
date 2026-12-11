@@ -1,0 +1,7 @@
+{
+  "model": "beats_lora",
+  "variant": "D",
+  "seed": 20261201,
+  "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+  "training_draws_sha256": "a7f0c55e90f4153ea93cc01f86ebb80730ba0d2c13054c600ef4326dd32bc736"
+}

@@ -1,0 +1,11 @@
+{
+  "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+  "manifest_windows": 7140,
+  "model_variant_seed_runs": 22,
+  "coverage": {
+    "train": 16,
+    "validation": 2,
+    "test": 4
+  },
+  "missing_primary_combinations": []
+}

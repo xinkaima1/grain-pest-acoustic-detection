@@ -1,0 +1,23 @@
+{
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "learning_rate": 0.0002,
+  "parameters": 1538,
+  "frozen_backbone_parameters": 90311792,
+  "threshold": 0.5,
+  "model": "beats_linear",
+  "variant": "D",
+  "seed": 20261130,
+  "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+  "training_draws_sha256": "a7f0c55e90f4153ea93cc01f86ebb80730ba0d2c13054c600ef4326dd32bc736",
+  "unique_training_windows": 4590,
+  "training_draws": 8960,
+  "training_steps": 1120,
+  "feature_cache": {
+    "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+    "torch": "2.9.1+cu128",
+    "torchaudio": "2.9.1+cu128",
+    "rows": 7140
+  },
+  "elapsed_seconds": 7.85
+}

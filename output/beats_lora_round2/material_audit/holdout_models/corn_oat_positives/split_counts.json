@@ -1,0 +1,30 @@
+{
+  "train": {
+    "clips": 4481,
+    "minutes": 746.83,
+    "days": 13,
+    "prefixes": 30,
+    "positive": 4164,
+    "negative": 317,
+    "by_material": {
+      "Corn Flakes": 194,
+      "Oatmeal": 358,
+      "Rice": 2796,
+      "Wheat Groats": 1133
+    }
+  },
+  "test": {
+    "clips": 543,
+    "minutes": 90.5,
+    "days": 3,
+    "prefixes": 75,
+    "positive": 543,
+    "negative": 0,
+    "by_material": {
+      "Corn Flakes": 130,
+      "Oatmeal": 98,
+      "Rice": 113,
+      "Wheat Groats": 202
+    }
+  }
+}

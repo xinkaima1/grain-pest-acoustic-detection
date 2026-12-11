@@ -1,0 +1,20 @@
+{
+  "sklearn": "1.9.0",
+  "support_vectors": 621,
+  "threshold": "margin >= 0; sigmoid of margin for ordering, not calibrated",
+  "model": "mfcc_svm",
+  "variant": "D",
+  "seed": 20261130,
+  "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+  "training_draws_sha256": "a7f0c55e90f4153ea93cc01f86ebb80730ba0d2c13054c600ef4326dd32bc736",
+  "unique_training_windows": 4590,
+  "training_draws": 8960,
+  "training_steps": 1120,
+  "feature_cache": {
+    "manifest_sha256": "5e1252f8d07bfd1ef12e12665dde01878e684034fac2b3008b30b8514b1ff56c",
+    "torch": "2.9.1+cu128",
+    "torchaudio": "2.9.1+cu128",
+    "rows": 7140
+  },
+  "elapsed_seconds": 2.14
+}
