@@ -119,6 +119,25 @@ def load_archived(round2, variant, expected):
     return output
 
 
+def review_windows(predictions):
+    """Align D LoRA runs on the same test clips, retaining any disagreement with the weak label."""
+    runs = {seed: {r['clip_id']: r['score'] for r in data if r['split'] == 'test'}
+            for (model, variant, seed), data in sorted(predictions.items())
+            if (model, variant) == ('beats_lora', 'D')}
+    rows = []
+    for row in predictions['beats_lora', 'D', SEED]:
+        if row['split'] != 'test':
+            continue
+        scores = {f'score_{seed}': values[row['clip_id']] for seed, values in runs.items()}
+        positive = sum(score >= THRESHOLD for score in scores.values())
+        mismatches = len(runs) - positive if row['label'] else positive
+        if mismatches:
+            fields = ('clip_id', 'timestamp', 'parent', 'source_frame', 'material', 'target', 'label', 'label_evidence')
+            rows.append({**{k: row[k] for k in fields}, 'threshold': THRESHOLD, 'runs': len(runs),
+                         'positive_runs': positive, 'label_mismatch_runs': mismatches, **scores})
+    return sorted(rows, key=lambda row: (-row['label_mismatch_runs'], row['timestamp'], row['clip_id']))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round2', type=Path, required=True)
@@ -182,6 +201,9 @@ def main():
     write_csv(args.out / 'by_recording.csv', groups)
     write_csv(args.out / 'alarm_events.csv', events)
     write_csv(args.out / 'threshold_sensitivity.csv', sensitivity)
+    review = review_windows(predictions)
+    if review:
+        write_csv(args.out / 'lora_d_review.csv', review)
     verification = {'manifest_sha256': manifest_hash, 'manifest_windows': len(rows), 'model_variant_seed_runs': len(predictions),
                     'coverage': {split: len({row['date'] for row in rows if row['split'] == split})
                                  for split in ('train', *SPLITS)}, 'missing_primary_combinations': missing}

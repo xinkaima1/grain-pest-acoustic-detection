@@ -34,9 +34,24 @@ D 组主种子 20261130 在同一测试划分上的逐窗计数如下。
 
 采用固定的 48 段录音计时，记录内存内单窗 24 kHz PCM 从重采样到输出活动分数的耗时。SVM 在 CPU 运行，CNN 和两种 BEATs 在 GPU 运行。四法中位数依次为 3.28、4.05、19.53、19.29 ms。设备、样本及 P95 数据见对应文件。[推理计时](results/inference_benchmark.csv) · [运行条件](results/inference_benchmark_environment.json)
 
-## 随机初始化复核
+## 重复训练与低内存复核
 
-D 组 LoRA 使用相同的 8,960 次训练抽样，在三个随机初始化下复测。白米留出检出为 1787/1788、1788/1788、1788/1788，外粮留出检出为 66/77、65/77、65/77，同一玉米片无虫录音的误报为 4/59、9/59、5/59。种子依次为 20261130、20261201、20261202。最后一个种子用断点分块恢复，保留优化器状态与样本次序。 [各次结果](results/comparison.csv)
+D 组 LoRA 四次训练沿用相同的 8,960 次抽样和 1,120 个更新步。下表按 0.50 阈值统计。首行为主实验，末行为低内存复核。[逐次汇总](results/comparison.csv)
+
+| 种子 | 每次前向计算的窗口数 | 白米验证检出 | 白米测试检出 | 异粮测试检出 | 玉米片无虫误报 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 20261130 | 8 | 187/192 | 1787/1788 | 66/77 | 4/59 |
+| 20261201 | 8 | 189/192 | 1788/1788 | 65/77 | 9/59 |
+| 20261202 | 8 | 187/192 | 1788/1788 | 65/77 | 5/59 |
+| 20261203 | 2 | 184/192 | 1788/1788 | 64/77 | 2/59 |
+
+四次异粮漏检都集中在 2023-05-31 的小麦粒四纹豆象录音中，该录音的 17 个窗口分别检出 6、5、5、4 个。其余 60 个异粮阳性窗口四次均检出。以窗口编号对齐四次预测，59 个玉米片无虫窗口中有 9 个至少误报一次，1 个每次都误报。各次共享同一批录音，不能累加为独立测试场次。[按录音统计](results/by_recording.csv)
+
+种子 20261203 使用内存映射特征、2 个 CPU 线程，每 2 个窗口计算一次梯度，累积 4 次后更新。每 80 步保存适配器、分类头与优化器状态。训练进度日志中进程 RSS 的最大采样值为 1,848 MiB，PyTorch 训练阶段显存分配峰值为 586 MiB。这些指标仅覆盖训练进程的相应记录。种子与微批次同时变化，无法将差异单独归因于任一因素。[运行配置与逐窗预测](results/lora_repeats/20261203/)
+
+低内存复核在 0.30、0.50、0.70 三个阈值下分别检出白米 1788、1788、1787 窗，检出异粮 64、64、63 窗，玉米片误报 5、2、1 窗。验证集没有无虫窗口。阈值对照用于回顾性分析，实际报警阈值仍需在独立数据上确定。[分阈值计数](results/threshold_sensitivity.csv)
+
+[优先复听清单](results/lora_d_review.csv)列出至少一次判读与窗口标签不一致的 23 个测试窗口，包含 13 个小麦粒、9 个玉米片和 1 个白米窗口。前 12 项的四次判读都与窗口标签不一致。按时间戳和起始帧定位原录音，结合场次记录判断是否有可听虫声或干扰。含虫时段的弱标签无法单独证明每个窗口都有虫声。
 
 ## 复现
 
@@ -59,5 +74,19 @@ OUT="$BASE/results"
 ```
 
 神经网络的随机初始化复测通过 `fit_baselines.py --variants D --seeds 20261201 20261202` 或 `repeat_lora.py --seeds 20261201 20261202` 运行。对 LoRA，可反复执行 `resume_lora.py --seed 20261202 --state .cache/lora_20261202_progress.pt` 至 1,120 步。它每次保存已更新的适配器、优化器及训练进度，`--round2` 和 `--out` 与上述脚本一致。补充阴性与单窗计时使用 `retest_and_benchmark.py`，需要工作区既有的 `score_d_negative_retest.py`、第一轮面粉 PCM 和湿米对照 PCM。
+
+复现低内存训练时，先准备第二轮的 `fbank.npy` 和 `fbank_metadata.json`。下面使用单独的输出目录，重复执行可从上次保存的步数继续。复现全程最多需 14 个区块。
+
+```bash
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
+REPEAT=.cache/lowmem_20261203
+mkdir -p "$REPEAT"
+for block in {1..14}; do
+  test -s "$REPEAT/lora_repeats/20261203/run.json" && break
+  "$BEATS_PY" -u "$BASE/resume_lora.py" --round2 "$ROUND2" --out "$REPEAT" \
+    --state "$REPEAT/progress.pt" --seed 20261203 --block 80 --microbatch 2 \
+    --progress-every 10 --cpu-threads 2 || break
+done
+```
 
 训练、档案核对和软件回放使用本机 WSL Ubuntu。Torch/TorchAudio 2.9.1、CUDA 12.8、NVIDIA GeForce RTX 4080 Laptop GPU、scikit-learn 1.9.0 及 FFmpeg 8.0.1 的实际版本写入相应结果。基础特征、音频和原始模型按 [A-SPID v2](https://www.kaggle.com/datasets/dkadyrov/stored-product-insect-database-spidb-aspids/versions/2) 与 [Microsoft BEATs](https://github.com/microsoft/unilm/tree/master/beats) 的发布来源获取。

@@ -1,4 +1,5 @@
 * text=auto
 output/**/manifest.json -text
 output/**/configuration.json -text
+output/beats_lora_round2/four_group_results/*/steps.jsonl text eol=lf
 *.pt binary
